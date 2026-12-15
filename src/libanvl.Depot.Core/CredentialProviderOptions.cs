@@ -7,6 +7,14 @@ namespace libanvl.Depot;
 /// </summary>
 public readonly struct CredentialProviderOptions
 {
+    /// <summary>Creates options with credential providers disabled.</summary>
+    public CredentialProviderOptions()
+    {
+        Enable = false;
+        OverrideDefaultCredentials = false;
+        AllowInteractive = false;
+    }
+
     /// <summary>
     /// An instance of <see cref="CredentialProviderOptions"/> that allows interactive prompts.
     /// </summary>
